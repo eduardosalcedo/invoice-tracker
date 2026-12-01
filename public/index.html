@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Invoice Tracker</h1>
+    <nav>
+      <a href="#/clients" data-nav="clients">Clients</a>
+      <a href="#/invoices" data-nav="invoices">Invoices</a>
+      <a href="#/summary" data-nav="summary">Summary</a>
+    </nav>
+  </header>
+  <main>
+    <div id="message" role="status" aria-live="polite"></div>
+    <div id="view"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
